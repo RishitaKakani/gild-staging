@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <radialGradient id="archive-glow" cx="72%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#24211a" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#141416" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+    <linearGradient id="warm-beam" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C9A24B" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#C9A24B" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="archival-lines" width="60" height="60" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="60" x2="60" y2="60" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.03"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#0A0A0B"/>
+  <rect width="1600" height="1000" fill="url(#archive-glow)"/>
+  <rect width="1600" height="1000" fill="url(#warm-beam)"/>
+  <rect width="1600" height="1000" fill="url(#archival-lines)"/>
+  <!-- Archival room architecture hints in deep shadow -->
+  <g opacity="0.18" stroke="#f2eee6" stroke-width="0.75" fill="none">
+    <rect x="780" y="120" width="700" height="760"/>
+    <line x1="780" y1="280" x2="1480" y2="280"/>
+    <line x1="780" y1="440" x2="1480" y2="440"/>
+    <line x1="780" y1="600" x2="1480" y2="600"/>
+    <line x1="780" y1="760" x2="1480" y2="760"/>
+    <line x1="1010" y1="120" x2="1010" y2="880"/>
+    <line x1="1240" y1="120" x2="1240" y2="880"/>
+  </g>
+  <!-- Subtle dossier stamp -->
+  <g transform="translate(1180, 780)" opacity="0.3">
+    <circle cx="90" cy="50" r="44" fill="none" stroke="#C9A24B" stroke-width="1"/>
+    <circle cx="90" cy="50" r="38" fill="none" stroke="#C9A24B" stroke-width="0.5" stroke-dasharray="3 3"/>
+    <text x="90" y="47" font-family="monospace" font-size="7" fill="#C9A24B" text-anchor="middle" letter-spacing="2">GREAT INDIAN</text>
+    <text x="90" y="58" font-family="monospace" font-size="6" fill="#C9A24B" text-anchor="middle" letter-spacing="1.5">LEGAL DIARIES</text>
+  </g>
+</svg>

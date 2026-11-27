@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <radialGradient id="exhibit-glow" cx="72%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#221e16" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#141416" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0A0A0B"/>
+  <rect width="1600" height="1000" fill="url(#exhibit-glow)"/>
+  <!-- Exhibit dossier container with audio waveform representation -->
+  <g transform="translate(700, 160)">
+    <rect width="720" height="660" fill="#121215" stroke="#C9A24B" stroke-width="0.75" stroke-opacity="0.25"/>
+    <rect x="0" y="0" width="720" height="50" fill="#18181c"/>
+    <text x="32" y="32" font-family="monospace" font-size="11" fill="#C9A24B" letter-spacing="3">EXHIBIT DOSSIER 01 · RECORDED INTERROGATION · GILD-EX-01</text>
+    
+    <!-- Waveform visual container -->
+    <g transform="translate(32, 100)">
+      <rect width="656" height="200" fill="#0c0c0e" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.08"/>
+      <line x1="0" y1="100" x2="656" y2="100" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.15"/>
+      <!-- Waveform amplitude bars -->
+      <g fill="#C9A24B" opacity="0.85">
+        <rect x="20" y="88" width="4" height="24" rx="1"/>
+        <rect x="30" y="80" width="4" height="40" rx="1"/>
+        <rect x="40" y="70" width="4" height="60" rx="1"/>
+        <rect x="50" y="55" width="4" height="90" rx="1"/>
+        <rect x="60" y="45" width="4" height="110" rx="1"/>
+        <rect x="70" y="60" width="4" height="80" rx="1"/>
+        <rect x="80" y="75" width="4" height="50" rx="1"/>
+        <rect x="90" y="68" width="4" height="64" rx="1"/>
+        <rect x="100" y="40" width="4" height="120" rx="1"/>
+        <rect x="110" y="30" width="4" height="140" rx="1"/>
+        <rect x="120" y="50" width="4" height="100" rx="1"/>
+        <rect x="130" y="65" width="4" height="70" rx="1"/>
+        <rect x="140" y="80" width="4" height="40" rx="1"/>
+        <rect x="150" y="72" width="4" height="56" rx="1"/>
+        <rect x="160" y="55" width="4" height="90" rx="1"/>
+        <rect x="170" y="38" width="4" height="124" rx="1"/>
+        <rect x="180" y="25" width="4" height="150" rx="1"/>
+        <rect x="190" y="42" width="4" height="116" rx="1"/>
+        <rect x="200" y="60" width="4" height="80" rx="1"/>
+        <rect x="210" y="74" width="4" height="52" rx="1"/>
+        <rect x="220" y="85" width="4" height="30" rx="1"/>
+        <rect x="230" y="66" width="4" height="68" rx="1"/>
+        <rect x="240" y="48" width="4" height="104" rx="1"/>
+        <rect x="250" y="32" width="4" height="136" rx="1"/>
+        <rect x="260" y="45" width="4" height="110" rx="1"/>
+        <rect x="270" y="58" width="4" height="84" rx="1"/>
+        <rect x="280" y="72" width="4" height="56" rx="1"/>
+        <rect x="290" y="82" width="4" height="36" rx="1"/>
+        <rect x="300" y="64" width="4" height="72" rx="1"/>
+        <rect x="310" y="40" width="4" height="120" rx="1"/>
+        <rect x="320" y="28" width="4" height="144" rx="1"/>
+        <rect x="330" y="46" width="4" height="108" rx="1"/>
+        <rect x="340" y="62" width="4" height="76" rx="1"/>
+        <rect x="350" y="78" width="4" height="44" rx="1"/>
+        <rect x="360" y="86" width="4" height="28" rx="1"/>
+        <rect x="370" y="70" width="4" height="60" rx="1"/>
+        <rect x="380" y="52" width="4" height="96" rx="1"/>
+        <rect x="390" y="35" width="4" height="130" rx="1"/>
+        <rect x="400" y="48" width="4" height="104" rx="1"/>
+        <rect x="410" y="65" width="4" height="70" rx="1"/>
+        <rect x="420" y="80" width="4" height="40" rx="1"/>
+        <rect x="430" y="72" width="4" height="56" rx="1"/>
+        <rect x="440" y="55" width="4" height="90" rx="1"/>
+        <rect x="450" y="36" width="4" height="128" rx="1"/>
+        <rect x="460" y="50" width="4" height="100" rx="1"/>
+        <rect x="470" y="68" width="4" height="64" rx="1"/>
+        <rect x="480" y="82" width="4" height="36" rx="1"/>
+        <rect x="490" y="75" width="4" height="50" rx="1"/>
+        <rect x="500" y="60" width="4" height="80" rx="1"/>
+        <rect x="510" y="44" width="4" height="112" rx="1"/>
+        <rect x="520" y="30" width="4" height="140" rx="1"/>
+        <rect x="530" y="48" width="4" height="104" rx="1"/>
+        <rect x="540" y="66" width="4" height="68" rx="1"/>
+        <rect x="550" y="80" width="4" height="40" rx="1"/>
+        <rect x="560" y="72" width="4" height="56" rx="1"/>
+        <rect x="570" y="56" width="4" height="88" rx="1"/>
+        <rect x="580" y="40" width="4" height="120" rx="1"/>
+        <rect x="590" y="58" width="4" height="84" rx="1"/>
+        <rect x="600" y="75" width="4" height="50" rx="1"/>
+        <rect x="610" y="84" width="4" height="32" rx="1"/>
+        <rect x="620" y="90" width="4" height="20" rx="1"/>
+      </g>
+      <!-- Time stamps -->
+      <text x="20" y="185" font-family="monospace" font-size="9" fill="#8C8A84">00:00:00</text>
+      <text x="590" y="185" font-family="monospace" font-size="9" fill="#8C8A84">00:48:12</text>
+    </g>
+
+    <!-- Episode Details -->
+    <g transform="translate(32, 340)">
+      <text x="0" y="24" font-family="serif" font-size="28" fill="#F2EEE6">Criminal Cases Outlook of India</text>
+      <text x="0" y="58" font-family="sans-serif" font-size="14" fill="#C9A24B">Triveni — Advocate</text>
+      <text x="0" y="82" font-family="sans-serif" font-size="12" fill="#8C8A84">Hosted by Ravi Daparthi · High Court of Karnataka jurisdiction dialogue</text>
+      <line x1="0" y1="120" x2="656" y2="120" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+      <rect x="0" y="150" width="220" height="38" fill="#1c1912" stroke="#C9A24B" stroke-width="1"/>
+      <text x="110" y="174" font-family="monospace" font-size="10" fill="#C9A24B" text-anchor="middle" letter-spacing="2">COMING SOON</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <radialGradient id="voice-glow" cx="72%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#1e1c17" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#141416" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0A0A0B"/>
+  <rect width="1600" height="1000" fill="url(#voice-glow)"/>
+  <!-- Broadcast recording room motif -->
+  <g transform="translate(740, 180)">
+    <rect width="680" height="640" fill="#111114" stroke="#f2eee6" stroke-width="0.75" stroke-opacity="0.12"/>
+    <text x="40" y="56" font-family="monospace" font-size="11" fill="#C9A24B" letter-spacing="3">INVESTIGATIVE BROADCASTER DOSSIER · GILD-HOST</text>
+    <line x1="40" y1="80" x2="640" y2="80" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+    
+    <!-- Acoustic chamber concentric rings -->
+    <g transform="translate(340, 320)" opacity="0.35" stroke="#C9A24B" fill="none">
+      <circle r="40" stroke-width="0.5"/>
+      <circle r="90" stroke-width="0.75" stroke-dasharray="4 4"/>
+      <circle r="150" stroke-width="1"/>
+      <circle r="210" stroke-width="0.5" stroke-dasharray="2 4"/>
+    </g>
+
+    <text x="40" y="140" font-family="serif" font-size="36" fill="#F2EEE6">Ravi Daparthi</text>
+    <text x="40" y="174" font-family="sans-serif" font-size="14" fill="#C9A24B">Host · Great Indian Legal Diaries</text>
+    <text x="40" y="210" font-family="sans-serif" font-size="12" fill="#8C8A84">"The law is not an abstraction. Every judgment begins with a human rupture."</text>
+    
+    <g transform="translate(40, 500)">
+      <text x="0" y="20" font-family="monospace" font-size="10" fill="#8C8A84" letter-spacing="2">DISTRIBUTION CHANNELS</text>
+      <text x="0" y="44" font-family="monospace" font-size="12" fill="#F2EEE6">YOUTUBE · LINKEDIN</text>
+      <text x="0" y="70" font-family="monospace" font-size="9" fill="#C9A24B" letter-spacing="1.5">OFFICIAL EPISODES RECORDED AFTER HOURS</text>
+    </g>
+  </g>
+</svg>

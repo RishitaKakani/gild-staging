@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <radialGradient id="evidence-glow" cx="72%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#201d16" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#141416" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0A0A0B"/>
+  <rect width="1600" height="1000" fill="url(#evidence-glow)"/>
+  <!-- Archival case register paper sheet -->
+  <g transform="translate(740, 160)">
+    <rect width="660" height="660" fill="#121215" stroke="#f2eee6" stroke-width="0.75" stroke-opacity="0.12"/>
+    <rect x="0" y="0" width="660" height="54" fill="#18181b"/>
+    <text x="36" y="34" font-family="monospace" font-size="11" fill="#C9A24B" letter-spacing="3">CASE REGISTER INTAKE · CR-IND-2026/09</text>
+    
+    <g transform="translate(36, 100)">
+      <text x="0" y="24" font-family="serif" font-size="32" fill="#F2EEE6">Every case leaves a record.</text>
+      <text x="0" y="60" font-family="sans-serif" font-size="13" fill="#8C8A84">Depositions, chargesheets, and courtroom testimonies on permanent file.</text>
+      
+      <!-- Docket metadata table lines -->
+      <g transform="translate(0, 110)">
+        <line x1="0" y1="0" x2="588" y2="0" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+        <text x="0" y="30" font-family="monospace" font-size="10" fill="#C9A24B">JURISDICTION</text>
+        <text x="180" y="30" font-family="monospace" font-size="11" fill="#F2EEE6">SUPREME COURT / SUBORDINATE COURTS</text>
+
+        <line x1="0" y1="55" x2="588" y2="55" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+        <text x="0" y="85" font-family="monospace" font-size="10" fill="#C9A24B">EVIDENCE CLASS</text>
+        <text x="180" y="85" font-family="monospace" font-size="11" fill="#F2EEE6">PRIMARY ORAL &amp; ELECTRONIC TRANSCRIPTS</text>
+
+        <line x1="0" y1="110" x2="588" y2="110" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+        <text x="0" y="140" font-family="monospace" font-size="10" fill="#C9A24B">STATUS</text>
+        <text x="180" y="140" font-family="monospace" font-size="11" fill="#9FB8C8">UNSEALED FOR INVESTIGATIVE DOCUMENTATION</text>
+
+        <line x1="0" y1="165" x2="588" y2="165" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+      </g>
+      
+      <!-- Stamped seal -->
+      <g transform="translate(420, 360)">
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#C9A24B" stroke-width="1.2" stroke-opacity="0.7"/>
+        <circle cx="60" cy="60" r="44" fill="none" stroke="#C9A24B" stroke-width="0.6" stroke-dasharray="2 2" stroke-opacity="0.5"/>
+        <text x="60" y="55" font-family="monospace" font-size="7" fill="#C9A24B" text-anchor="middle" letter-spacing="1.5">OFFICIAL RECORD</text>
+        <text x="60" y="70" font-family="monospace" font-size="8" fill="#C9A24B" text-anchor="middle" letter-spacing="2">VERIFIED</text>
+      </g>
+    </g>
+  </g>
+</svg>

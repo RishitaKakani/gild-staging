@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <radialGradient id="docket-glow" cx="70%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#1e1c18" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#141416" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0A0A0B"/>
+  <rect width="1600" height="1000" fill="url(#docket-glow)"/>
+  <!-- Docket index dossier rows -->
+  <g transform="translate(740, 150)">
+    <rect width="700" height="700" fill="#111113" stroke="#f2eee6" stroke-width="0.75" stroke-opacity="0.12"/>
+    <!-- Docket header strip -->
+    <rect x="0" y="0" width="700" height="54" fill="#17171a"/>
+    <text x="32" y="34" font-family="monospace" font-size="11" fill="#C9A24B" letter-spacing="3">SUPREME COURT &amp; HIGH COURT DOCKET INDEX · GILD-03</text>
+    <!-- Stamped dossier tabs -->
+    <g transform="translate(32, 80)">
+      <!-- Row 1 -->
+      <rect x="0" y="0" width="636" height="76" fill="#141417" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+      <rect x="0" y="0" width="5" height="76" fill="#C9A24B"/>
+      <text x="24" y="32" font-family="monospace" font-size="12" fill="#C9A24B">DKT-01</text>
+      <text x="96" y="32" font-family="serif" font-size="18" fill="#F2EEE6">Landmark Cases</text>
+      <text x="96" y="56" font-family="sans-serif" font-size="10" fill="#8C8A84">Constitutional and criminal judgments that redefined Indian jurisprudence</text>
+
+      <!-- Row 2 -->
+      <rect x="0" y="92" width="636" height="76" fill="#141417" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+      <rect x="0" y="92" width="5" height="76" fill="#C9A24B"/>
+      <text x="24" y="124" font-family="monospace" font-size="12" fill="#C9A24B">DKT-02</text>
+      <text x="96" y="124" font-family="serif" font-size="18" fill="#F2EEE6">Criminal Justice Reform</text>
+      <text x="96" y="148" font-family="sans-serif" font-size="10" fill="#8C8A84">Statutory promises versus trial reality in subordinate courtrooms</text>
+
+      <!-- Row 3 -->
+      <rect x="0" y="184" width="636" height="76" fill="#141417" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+      <rect x="0" y="184" width="5" height="76" fill="#C9A24B"/>
+      <text x="24" y="216" font-family="monospace" font-size="12" fill="#C9A24B">DKT-03</text>
+      <text x="96" y="216" font-family="serif" font-size="18" fill="#F2EEE6">Forensic &amp; Digital Evidence</text>
+      <text x="96" y="240" font-family="sans-serif" font-size="10" fill="#8C8A84">Electronic record integrity, certificate 65B/63, and hash admissibility</text>
+
+      <!-- Row 4 -->
+      <rect x="0" y="276" width="636" height="76" fill="#141417" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+      <rect x="0" y="276" width="5" height="76" fill="#C9A24B"/>
+      <text x="24" y="308" font-family="monospace" font-size="12" fill="#C9A24B">DKT-04</text>
+      <text x="96" y="308" font-family="serif" font-size="18" fill="#F2EEE6">Cybercrime</text>
+      <text x="96" y="332" font-family="sans-serif" font-size="10" fill="#8C8A84">Offences manufactured on networks and interstate cross-jurisdiction</text>
+
+      <!-- Row 5 -->
+      <rect x="0" y="368" width="636" height="76" fill="#141417" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+      <rect x="0" y="368" width="5" height="76" fill="#C9A24B"/>
+      <text x="24" y="400" font-family="monospace" font-size="12" fill="#C9A24B">DKT-05</text>
+      <text x="96" y="400" font-family="serif" font-size="18" fill="#F2EEE6">Witness Protection</text>
+      <text x="96" y="424" font-family="sans-serif" font-size="10" fill="#8C8A84">The perils of trial testimony and sworn eyewitness survival</text>
+
+      <!-- Row 6 -->
+      <rect x="0" y="460" width="636" height="76" fill="#141417" stroke="#f2eee6" stroke-width="0.5" stroke-opacity="0.1"/>
+      <rect x="0" y="460" width="5" height="76" fill="#C9A24B"/>
+      <text x="24" y="492" font-family="monospace" font-size="12" fill="#C9A24B">DKT-06</text>
+      <text x="96" y="492" font-family="serif" font-size="18" fill="#F2EEE6">Law in the AI Decade</text>
+      <text x="96" y="516" font-family="sans-serif" font-size="10" fill="#8C8A84">Autonomous evidence, synthetic generation, and algorithmic scrutiny</text>
+    </g>
+  </g>
+</svg>

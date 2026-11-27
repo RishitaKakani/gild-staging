@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <radialGradient id="decade-glow" cx="75%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#182028" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#101419" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+    <pattern id="matrix-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#9FB8C8" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#0A0A0B"/>
+  <rect width="1600" height="1000" fill="url(#decade-glow)"/>
+  <rect width="1600" height="1000" fill="url(#matrix-grid)"/>
+  <!-- OCR digital discovery blueprint -->
+  <g transform="translate(720, 160)">
+    <rect width="660" height="660" fill="#0d1117" stroke="#9FB8C8" stroke-width="1" stroke-opacity="0.25"/>
+    <!-- Scanning laser trace line -->
+    <line x1="20" y1="220" x2="640" y2="220" stroke="#9FB8C8" stroke-width="1.5" stroke-opacity="0.8"/>
+    <rect x="20" y="210" width="620" height="20" fill="#9FB8C8" fill-opacity="0.04"/>
+    <!-- Machine bounding box annotations -->
+    <rect x="60" y="80" width="280" height="48" fill="none" stroke="#C9A24B" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="64" y="74" font-family="monospace" font-size="8" fill="#C9A24B">[ENTITY: STATUTE REF BSA_SEC_63]</text>
+    <text x="76" y="110" font-family="monospace" font-size="12" fill="#F2EEE6">BHARATIYA SAKSHYA ADHINIYAM</text>
+
+    <rect x="60" y="150" width="380" height="42" fill="none" stroke="#9FB8C8" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="64" y="144" font-family="monospace" font-size="8" fill="#9FB8C8">[TOKEN_SEQ: 0x4B92 - CONFIDENCE 99.8%]</text>
+    <text x="76" y="176" font-family="monospace" font-size="12" fill="#9FB8C8">HASH ADMISSIBILITY · ELECTRONIC TRANSCRIPT</text>
+
+    <!-- Data matrix nodes -->
+    <g transform="translate(60, 260)" opacity="0.7">
+      <rect x="0" y="0" width="160" height="110" fill="#141c24" stroke="#9FB8C8" stroke-width="0.5"/>
+      <text x="16" y="28" font-family="monospace" font-size="9" fill="#9FB8C8">NODE_01: FIR</text>
+      <text x="16" y="52" font-family="monospace" font-size="8" fill="#8C8A84">STATUS: INGESTED</text>
+      <text x="16" y="72" font-family="monospace" font-size="8" fill="#8C8A84">SCHEMA: CR-482</text>
+      <text x="16" y="92" font-family="monospace" font-size="8" fill="#C9A24B">CONFIRMED</text>
+
+      <line x1="160" y1="55" x2="220" y2="55" stroke="#9FB8C8" stroke-width="1" stroke-dasharray="2 2"/>
+
+      <rect x="220" y="0" width="160" height="110" fill="#141c24" stroke="#9FB8C8" stroke-width="0.5"/>
+      <text x="236" y="28" font-family="monospace" font-size="9" fill="#9FB8C8">NODE_02: DEPOSITION</text>
+      <text x="236" y="52" font-family="monospace" font-size="8" fill="#8C8A84">VECTOR EMBED: 1536D</text>
+      <text x="236" y="72" font-family="monospace" font-size="8" fill="#8C8A84">CROSS-REF: 14 PRECEDENTS</text>
+      <text x="236" y="92" font-family="monospace" font-size="8" fill="#C9A24B">LINKED</text>
+    </g>
+
+    <text x="60" y="610" font-family="monospace" font-size="10" fill="#9FB8C8" letter-spacing="2">GILD · FUTURE OF JURISPRUDENCE · MACHINE EVIDENCE ARCHIVE</text>
+  </g>
+</svg>
